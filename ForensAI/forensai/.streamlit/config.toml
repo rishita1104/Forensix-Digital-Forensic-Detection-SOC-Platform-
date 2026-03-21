@@ -1,0 +1,9 @@
+[ui]
+hideSidebarNav = true
+
+[theme]
+base = "dark"
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#1a2332"
+textColor = "#e2e8f0"
+primaryColor = "#00e5cc"
